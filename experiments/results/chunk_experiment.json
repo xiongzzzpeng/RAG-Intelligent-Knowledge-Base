@@ -1,0 +1,41 @@
+{
+  "source_pages": 5,
+  "results": [
+    {
+      "chunk_size": 200,
+      "overlap": 40,
+      "chunk_count": 8,
+      "avg_length": 99.5,
+      "min_length": 1,
+      "max_length": 200,
+      "short_chunks_under_20": 2
+    },
+    {
+      "chunk_size": 300,
+      "overlap": 50,
+      "chunk_count": 5,
+      "avg_length": 150.8,
+      "min_length": 115,
+      "max_length": 202,
+      "short_chunks_under_20": 0
+    },
+    {
+      "chunk_size": 300,
+      "overlap": 100,
+      "chunk_count": 6,
+      "avg_length": 126.0,
+      "min_length": 2,
+      "max_length": 202,
+      "short_chunks_under_20": 1
+    },
+    {
+      "chunk_size": 500,
+      "overlap": 50,
+      "chunk_count": 5,
+      "avg_length": 150.8,
+      "min_length": 115,
+      "max_length": 202,
+      "short_chunks_under_20": 0
+    }
+  ]
+}
