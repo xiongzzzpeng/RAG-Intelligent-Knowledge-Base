@@ -1,1 +1,4 @@
 pymupdf>=1.24
+transformers>=4.40
+sentence-transformers>=3.0
+torch>=2.0

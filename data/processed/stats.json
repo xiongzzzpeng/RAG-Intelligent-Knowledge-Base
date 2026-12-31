@@ -1,8 +1,8 @@
 {
   "raw_dir": "C:\\Users\\ASUS\\Desktop\\extend\\RAG Intelligent Knowledge Base\\data\\raw",
-  "documents": 3,
-  "pages": 5,
-  "chunks": 5,
+  "documents": 5,
+  "pages": 7,
+  "chunks": 9,
   "chunk_size": 300,
   "overlap": 50,
   "cleaned": true

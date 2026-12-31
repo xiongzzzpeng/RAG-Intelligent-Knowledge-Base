@@ -1,0 +1,194 @@
+{
+  "model": "BAAI/bge-small-zh-v1.5",
+  "vocab_size": 21128,
+  "text": "RAG（检索增强生成）把文档切成片段，再用 BGE 向量检索找出最相关的上下文。",
+  "char_count": 40,
+  "token_count_with_special": 36,
+  "token_count_without_special": 34,
+  "unk_count": 2,
+  "lowercase_text": "rag（检索增强生成）把文档切成片段，再用 bge 向量检索找出最相关的上下文。",
+  "lowercase_token_count": 38,
+  "lowercase_unk_count": 0,
+  "tokens": [
+    {
+      "index": 0,
+      "token": "[CLS]",
+      "id": 101
+    },
+    {
+      "index": 1,
+      "token": "[UNK]",
+      "id": 100
+    },
+    {
+      "index": 2,
+      "token": "（",
+      "id": 8020
+    },
+    {
+      "index": 3,
+      "token": "检",
+      "id": 3466
+    },
+    {
+      "index": 4,
+      "token": "索",
+      "id": 5164
+    },
+    {
+      "index": 5,
+      "token": "增",
+      "id": 1872
+    },
+    {
+      "index": 6,
+      "token": "强",
+      "id": 2487
+    },
+    {
+      "index": 7,
+      "token": "生",
+      "id": 4495
+    },
+    {
+      "index": 8,
+      "token": "成",
+      "id": 2768
+    },
+    {
+      "index": 9,
+      "token": "）",
+      "id": 8021
+    },
+    {
+      "index": 10,
+      "token": "把",
+      "id": 2828
+    },
+    {
+      "index": 11,
+      "token": "文",
+      "id": 3152
+    },
+    {
+      "index": 12,
+      "token": "档",
+      "id": 3440
+    },
+    {
+      "index": 13,
+      "token": "切",
+      "id": 1147
+    },
+    {
+      "index": 14,
+      "token": "成",
+      "id": 2768
+    },
+    {
+      "index": 15,
+      "token": "片",
+      "id": 4275
+    },
+    {
+      "index": 16,
+      "token": "段",
+      "id": 3667
+    },
+    {
+      "index": 17,
+      "token": "，",
+      "id": 8024
+    },
+    {
+      "index": 18,
+      "token": "再",
+      "id": 1086
+    },
+    {
+      "index": 19,
+      "token": "用",
+      "id": 4500
+    },
+    {
+      "index": 20,
+      "token": "[UNK]",
+      "id": 100
+    },
+    {
+      "index": 21,
+      "token": "向",
+      "id": 1403
+    },
+    {
+      "index": 22,
+      "token": "量",
+      "id": 7030
+    },
+    {
+      "index": 23,
+      "token": "检",
+      "id": 3466
+    },
+    {
+      "index": 24,
+      "token": "索",
+      "id": 5164
+    },
+    {
+      "index": 25,
+      "token": "找",
+      "id": 2823
+    },
+    {
+      "index": 26,
+      "token": "出",
+      "id": 1139
+    },
+    {
+      "index": 27,
+      "token": "最",
+      "id": 3297
+    },
+    {
+      "index": 28,
+      "token": "相",
+      "id": 4685
+    },
+    {
+      "index": 29,
+      "token": "关",
+      "id": 1068
+    },
+    {
+      "index": 30,
+      "token": "的",
+      "id": 4638
+    },
+    {
+      "index": 31,
+      "token": "上",
+      "id": 677
+    },
+    {
+      "index": 32,
+      "token": "下",
+      "id": 678
+    },
+    {
+      "index": 33,
+      "token": "文",
+      "id": 3152
+    },
+    {
+      "index": 34,
+      "token": "。",
+      "id": 511
+    },
+    {
+      "index": 35,
+      "token": "[SEP]",
+      "id": 102
+    }
+  ]
+}
